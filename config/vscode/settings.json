@@ -82,5 +82,12 @@
             "sha256": "3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98",
             "allowed": true
         }
-    ]
+    ],
+    "go.alternateTools": { "go": "/home/hafidnrzs/.gvm/gos/go1.26.4/bin/go" },
+    "[rust]": {
+        "editor.tabSize": 4,
+        "editor.indentSize": 4
+    },
+    "editor.textMateWebAssembly": true,
+    "editor.experimentalGpuAcceleration": "on"
 }
